@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gradient Background Generator</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🎨 Gradient Generator</h1>
+
+    <p class="subtitle">
+        Generate beautiful random gradient backgrounds instantly.
+    </p>
+
+    <div class="color-box">
+
+        <div class="color-item">
+            <span id="color1Box"></span>
+            <h3 id="color1">#4F46E5</h3>
+        </div>
+
+        <div class="color-item">
+            <span id="color2Box"></span>
+            <h3 id="color2">#EC4899</h3>
+        </div>
+
+    </div>
+
+    <button id="generateBtn">
+        Generate Gradient
+    </button>
+
+    <div class="code-box">
+
+<pre id="cssCode">
+background: linear-gradient( 135deg,
+#4F46E5, #EC4899
+);
+</pre>
+
+    </div>
+
+    <button id="copyBtn">
+        Copy CSS
+    </button>
+
+</div>
+
+<div id="toast">
+    ✔ CSS Copied!
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>⏱️ Stopwatch</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+    <!-- header -->
+    <div class="header">
+        <h1>Stopwatch</h1>
+    </div>
+
+    <!-- timer display -->
+    <div class="timer-display">
+        <div class="timer-time" id="timerDisplay">
+            <span id="secondsDisplay">00</span>
+            <span class="separator">.</span>
+            <span class="milliseconds" id="millisecondsDisplay">00</span>
+        </div>
+        <div class="timer-status">
+            <span class="dot reset" id="statusDot"></span>
+            <span id="statusText">Ready</span>
+        </div>
+    </div>
+
+    <!-- buttons -->
+    <div class="button-group">
+        <button class="btn btn-start" id="startBtn">▶ Start</button>
+        <button class="btn btn-stop" id="stopBtn" disabled>⏹ Stop</button>
+        <button class="btn btn-reset" id="resetBtn">⟲ Reset</button>
+    </div>
+
+    <!-- info: lap counter + status -->
+    <div class="info-row">
+        <span class="lap-counter">
+            ⏱️ Laps <span id="lapCount">0</span>
+        </span>
+        <span class="status-badge" id="statusBadge">● idle</span>
+    </div>
+
+    <!-- <div class="footer-note">
+        <span class="sound-pulse"></span> click button · sound enabled 
+    </div> -->
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

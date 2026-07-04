@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>📊 Student Result Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="calculator-card">
+  <!-- header -->
+  <div class="header">
+    <h1>Result Calculator</h1>
+  </div>
+
+  <!-- subject inputs -->
+  <div class="subject-grid">
+    <div class="subject-row">
+      <span class="subject-label"><span class="icon"></span> Bangla</span>
+      <input type="number" id="banglaInput" placeholder="0-100" min="0" max="100" inputmode="numeric" />
+    </div>
+    <div class="subject-row">
+      <span class="subject-label"><span class="icon"></span> English</span>
+      <input type="number" id="englishInput" placeholder="0-100" min="0" max="100" inputmode="numeric" />
+    </div>
+    <div class="subject-row">
+      <span class="subject-label"><span class="icon"></span> Math</span>
+      <input type="number" id="mathInput" placeholder="0-100" min="0" max="100" inputmode="numeric" />
+    </div>
+  </div>
+
+  <!-- calculate button -->
+  <div class="calculate-wrapper">
+    <button class="btn-calculate" id="calculateBtn"> Calculate</button>
+  </div>
+
+  <!-- result panel -->
+  <div class="result-panel" id="resultPanel">
+    <div class="result-grid">
+      <div class="result-item">
+        <span class="label"> Total</span>
+        <span class="value" id="totalDisplay">—</span>
+      </div>
+      <div class="result-item">
+        <span class="label"> Average</span>
+        <span class="value" id="averageDisplay">—</span>
+      </div>
+      <div class="result-item">
+        <span class="label">🏅 Grade</span>
+        <span class="value grade" id="gradeDisplay">—</span>
+      </div>
+    </div>
+    <!-- small reset -->
+    <div class="reset-row">
+      <button class="btn-reset" id="resetBtn">⟲ Clear</button>
+    </div>
+  </div>
+
+  <div class="footer-note">
+    <span class="sound-pulse"></span> developed by <a href="#" target="_blank">MN SAKIB</a>
+  </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

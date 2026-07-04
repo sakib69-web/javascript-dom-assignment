@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Number Guessing Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="game-card">
+  <!-- title -->
+  <div class="game-title">
+    <h1>Guess the Number</h1>
+  </div>
+
+  <!-- range badge -->
+  <div class="badge-wrapper">
+    <div class="range-badge">🔢 1 – 100</div>
+  </div>
+
+  <!-- secret number (hidden) -->
+  <div class="secret-area">
+    <div class="secret-box">
+      <div class="label">🎲 secret</div>
+      <div class="number hidden" id="secretDisplay">??</div>
+    </div>
+  </div>
+
+  <!-- feedback -->
+  <div class="feedback" id="feedbackArea">
+    <p id="feedbackText">Enter a number &amp; guess</p>
+  </div>
+
+  <!-- input + guess button -->
+  <div class="input-group">
+    <input type="number" id="guessInput" placeholder="e.g. 42" min="1" max="100" inputmode="numeric" />
+    <button id="guessBtn">🔍 Guess</button>
+  </div>
+
+  <!-- action row: new game / reset -->
+  <div class="action-row">
+    <button class="action-btn" id="newGameBtn">🔄 New Game</button>
+    <button class="action-btn" id="resetBtn">⟲ Reset</button>
+  </div>
+
+  <!-- attempt counter -->
+  <div class="attempt-counter">
+    <span class="sound-pulse"></span> Attempts: <span id="attemptCount">0</span>
+  </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

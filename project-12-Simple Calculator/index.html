@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>🧮 Simple Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="calculator-card">
+    <!-- header -->
+    <div class="header">
+        <h1>Calculator</h1>
+    </div>
+
+    <!-- inputs -->
+    <div class="input-group">
+        <div class="input-row">
+            <span class="input-label"><span class="icon">🔢</span> Number 1</span>
+            <input type="number" id="num1" placeholder="e.g. 12" step="any" inputmode="decimal" />
+        </div>
+        <div class="input-row">
+            <span class="input-label"><span class="icon">🔢</span> Number 2</span>
+            <input type="number" id="num2" placeholder="e.g. 8" step="any" inputmode="decimal" />
+        </div>
+    </div>
+
+    <!-- operation buttons -->
+    <div class="operation-grid">
+        <button class="op-btn add" data-op="add">➕</button>
+        <button class="op-btn sub" data-op="subtract">➖</button>
+        <button class="op-btn mul" data-op="multiply">✖️</button>
+        <button class="op-btn div" data-op="divide">➗</button>
+    </div>
+
+    <!-- result panel -->
+    <div class="result-panel">
+        <span class="result-label">Result</span>
+        <span class="result-value" id="resultDisplay">0</span>
+    </div>
+
+    <!-- clear button -->
+    <div class="reset-row">
+        <button class="btn-reset" id="clearBtn">⟲ Clear</button>
+    </div>
+
+    <div class="footer-note">
+        <span class="sound-pulse"></span> developed by <a href="#" target="_blank">MN SAKIB</a>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

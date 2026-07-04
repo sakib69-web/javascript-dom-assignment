@@ -1,0 +1,286 @@
+/* Google Font */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    transition:.7s;
+
+    background:linear-gradient(135deg,#4F46E5,#EC4899);
+
+}
+
+/* Container */
+
+.container{
+
+    width:500px;
+
+    max-width:92%;
+
+    padding:40px;
+
+    border-radius:25px;
+
+    text-align:center;
+
+    background:rgba(255,255,255,.10);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.18);
+
+    box-shadow:
+    0 20px 45px rgba(0,0,0,.35);
+
+}
+
+/* Heading */
+
+h1{
+
+    color:#fff;
+
+    font-size:34px;
+
+    margin-bottom:10px;
+
+}
+
+.subtitle{
+
+    color:#ddd;
+
+    margin-bottom:35px;
+
+    font-size:15px;
+
+}
+
+/* Color Preview */
+
+.color-box{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:35px;
+
+    margin-bottom:35px;
+
+}
+
+.color-item{
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+.color-item span{
+
+    width:70px;
+
+    height:70px;
+
+    border-radius:50%;
+
+    border:4px solid rgba(255,255,255,.4);
+
+    box-shadow:0 8px 20px rgba(0,0,0,.3);
+
+    margin-bottom:15px;
+
+}
+
+.color-item h3{
+
+    color:#fff;
+
+    font-size:17px;
+
+}
+
+/* Buttons */
+
+button{
+
+    width:100%;
+
+    padding:16px;
+
+    border:none;
+
+    border-radius:14px;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+    margin-top:18px;
+
+}
+
+#generateBtn{
+
+    background:#38bdf8;
+
+    color:white;
+
+}
+
+#generateBtn:hover{
+
+    background:#0ea5e9;
+
+    transform:translateY(-3px);
+
+    box-shadow:0 10px 25px rgba(56,189,248,.45);
+
+}
+
+#copyBtn{
+
+    background:#22c55e;
+
+    color:white;
+
+}
+
+#copyBtn:hover{
+
+    background:#16a34a;
+
+    transform:translateY(-3px);
+
+    box-shadow:0 10px 25px rgba(34,197,94,.45);
+
+}
+
+/* Code Box */
+
+.code-box{
+
+    margin-top:30px;
+
+    padding:22px;
+
+    border-radius:15px;
+
+    background:#0f172a;
+
+    text-align:left;
+
+}
+
+pre{
+
+    color:#7dd3fc;
+
+    font-family:'Fira Code',monospace;
+
+    white-space:pre-wrap;
+
+    word-break:break-word;
+
+    font-size:15px;
+
+    line-height:28px;
+
+}
+
+/* Toast */
+
+#toast{
+
+    position:fixed;
+
+    bottom:30px;
+
+    right:30px;
+
+    background:#16a34a;
+
+    color:#fff;
+
+    padding:15px 25px;
+
+    border-radius:10px;
+
+    opacity:0;
+
+    transform:translateY(40px);
+
+    transition:.4s;
+
+    font-weight:600;
+
+}
+
+#toast.show{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+/* Responsive */
+
+@media(max-width:600px){
+
+.container{
+
+    padding:30px 20px;
+
+}
+
+h1{
+
+    font-size:28px;
+
+}
+
+.color-box{
+
+    gap:20px;
+
+}
+
+.color-item span{
+
+    width:60px;
+
+    height:60px;
+
+}
+
+button{
+
+    font-size:16px;
+
+}
+
+}
